@@ -13,7 +13,7 @@
     </td>
     <td width="33%" valign="top">
       <img src="https://raw.githubusercontent.com/GDKsoftware/OfficeXML4D/main/logo.svg" width="56" alt="">
-      <h3><a href="https://github.com/GDKsoftware/OfficeXML4D">Office4D</a></h3>
+      <h3><a href="https://github.com/GDKsoftware/OfficeXML4D">OfficeXML4D</a></h3>
       Read and write Word, Excel and PowerPoint documents from Delphi, without Microsoft Office installed.<br><br>
       <img alt="Stars" src="https://img.shields.io/github/stars/GDKsoftware/OfficeXML4D?style=flat-square&label=%E2%98%85&labelColor=002151&color=65BA13">
     </td>
@@ -30,8 +30,8 @@
 
 <table>
   <tr>
-    <td width="190" valign="top"><a href="https://github.com/GDKsoftware/Pdf4D"><b>Pdf4D</b></a></td>
-    <td valign="top">Read PDF documents: pages, outlines, form fields, attachments and text extraction. A native port of Apache PDFBox</td>
+    <td width="190" valign="top"><a href="https://github.com/GDKsoftware/Javascript4D"><b>Javascript4D</b></a></td>
+    <td valign="top">JavaScript parser and interpreter: ECMAScript 5.1 plus ES2015+ features such as classes, promises and generators</td>
   </tr>
   <tr>
     <td width="190" valign="top"><a href="https://github.com/GDKsoftware/Chart4D"><b>Chart4D</b></a></td>
@@ -42,8 +42,20 @@
     <td valign="top">Mail, Calendar, Contacts and SharePoint via the Graph API, with OAuth2 and PKCE</td>
   </tr>
   <tr>
-    <td width="190" valign="top"><a href="https://github.com/GDKsoftware/Javascript4D"><b>Javascript4D</b></a></td>
-    <td valign="top">JavaScript parser and interpreter: ECMAScript 5.1 plus ES2015+ features such as classes, promises and generators</td>
+    <td width="190" valign="top"><a href="https://github.com/GDKsoftware/Pdf4D"><b>Pdf4D</b></a></td>
+    <td valign="top">Read PDF documents: pages, outlines, form fields, attachments and text extraction. A native port of Apache PDFBox</td>
+  </tr>
+  <tr>
+    <td width="190" valign="top"><a href="https://github.com/GDKsoftware/Terminal4D"><b>Terminal4D</b></a></td>
+    <td valign="top">Terminal emulator component for VCL: runs a console program in your application, without WebView or external DLLs</td>
+  </tr>
+  <tr>
+    <td width="190" valign="top"><a href="https://github.com/GDKsoftware/Crypto4D"><b>Crypto4D</b></a></td>
+    <td valign="top">Verify digital signatures and JSON Web Tokens, encrypt with AES-GCM and hash passwords, in pure Delphi</td>
+  </tr>
+  <tr>
+    <td width="190" valign="top"><a href="https://github.com/GDKsoftware/WebSocket4D"><b>WebSocket4D</b></a></td>
+    <td valign="top">WebSocket client (RFC 6455) for Delphi on Windows</td>
   </tr>
 </table>
 
@@ -83,7 +95,7 @@ Connect your Delphi applications and data to Claude and other AI assistants thro
   </tr>
   <tr>
     <td width="190" valign="top"><a href="https://github.com/GDKsoftware/Windows-SSO"><b>Windows-SSO</b></a></td>
-    <td valign="top">Windows Single Sign-On authentication library</td>
+    <td valign="top">Look up the name of the signed-in Windows user, without asking for credentials</td>
   </tr>
   <tr>
     <td width="190" valign="top"><a href="https://github.com/GDKsoftware/Hypothesis4D"><b>Hypothesis4D</b></a></td>
