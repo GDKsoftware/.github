@@ -38,6 +38,10 @@
     <td valign="top">Publication-ready charts for VCL and FMX with clean newspaper-style defaults and PNG export</td>
   </tr>
   <tr>
+    <td width="190" valign="top"><a href="https://github.com/GDKsoftware/Collections4D"><b>Collections4D</b></a></td>
+    <td valign="top">Lightweight, thread-safe interfaced collections, queries and a dependency container, using only the RTL</td>
+  </tr>
+  <tr>
     <td width="190" valign="top"><a href="https://github.com/GDKsoftware/Microsoft365-4D"><b>Microsoft365-4D</b></a></td>
     <td valign="top">Mail, Calendar, Contacts and SharePoint via the Graph API, with OAuth2 and PKCE</td>
   </tr>
